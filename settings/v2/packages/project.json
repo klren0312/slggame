@@ -1,0 +1,21 @@
+{
+  "general": {
+    "designResolution": {
+      "width": 960,
+      "height": 640,
+      "policy": 3
+    }
+  },
+  "__version__": "1.0.6",
+  "fbx": {
+    "legacyFbxImporter": {
+      "visible": true
+    }
+  },
+  "layer": [
+    {
+      "name": "canvas_19",
+      "value": 524288
+    }
+  ]
+}

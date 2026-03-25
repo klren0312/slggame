@@ -1,0 +1,51 @@
+# Cocos Creator 项目忽略文件
+
+# 编辑器缓存
+library/
+temp/
+local/
+
+# 构建输出
+build/
+web-mobile/
+web-desktop/
+native/
+windows/
+mac/
+ios/
+android/
+
+# IDE 配置
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Node.js
+node_modules/
+
+# TypeScript 编译输出
+*.js.map
+*.d.ts
+
+# 备份文件
+*.bak
+*.orig
+
+# 个人设置
+.creator/
+.claude/
+
+# 打包文件
+*.zip
+*.rar
+*.7z

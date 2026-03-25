@@ -1,0 +1,13 @@
+{
+  "name": "slg-game",
+  "uuid": "slg-game-001",
+  "version": "0.1.0",
+  "description": "SLG策略战争游戏",
+  "author": "Developer",
+  "license": "MIT",
+  "creator": {
+    "version": "3.8.8"
+  },
+  "scripts": {},
+  "dependencies": {}
+}
