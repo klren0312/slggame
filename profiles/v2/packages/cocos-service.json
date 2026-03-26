@@ -1,0 +1,15 @@
+{
+  "__version__": "3.0.9",
+  "builder": {
+    "options": {
+      "web-desktop": {
+        "configID": "f6bb7d",
+        "services": []
+      }
+    }
+  },
+  "builder-options": {
+    "configID": "f6bb7d",
+    "services": []
+  }
+}
